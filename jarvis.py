@@ -304,7 +304,7 @@ def create_screen_share_component():
 
 
 # =================== Video Frame Processing (Camera) ===================
-def video_frame_callback(frame):
+def video_frame_callback(frame): #Process frame function
     """Called for each webcam frame; push a small RGB copy into our buffer."""
     try:
         img = frame.to_ndarray(format="bgr24")               # AV frame -> BGR numpy
